@@ -1,7 +1,9 @@
-# PMTDHL: Parallel Multi-Criteria Tree Decomposition-Based Hub Labeling for Diversified Queries over Heterogeneous Road Networks
+# PMTDHL: Tree-Decomposed Parallel Multi-Criteria Hub Labeling for Versatile Queries on Road
+Networks
 
 This repository contains the official implementation of the paper:
-**PMTDHL: Parallel Multi-Criteria Tree Decomposition-Based Hub Labeling for Diversified Queries over Heterogeneous Road Networks**
+**PMTDHL: PMTDHL: Tree-Decomposed Parallel Multi-Criteria Hub Labeling for Versatile Queries on Road
+Networks**
 
 ## Overview
 We propose PMTDHL, a parallel multi-criteria tree decomposition-based hub labeling framework optimized for heterogeneous road networks. It supports unified diversified queries including shortest path (SP), k-nearest neighbor (KNN), and local clustering coefficient (LCC) queries with high efficiency.
